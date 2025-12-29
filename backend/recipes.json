@@ -1,0 +1,1296 @@
+[
+    {
+        "id": 1,
+        "name": "Omelette",
+        "ingredients": [
+            "eggs",
+            "cheese",
+            "milk",
+            "butter"
+        ],
+        "steps": [
+            "Crack eggs into a bowl and whisk with milk.",
+            "Melt butter in a non-stick pan over medium heat.",
+            "Pour egg mixture into the pan.",
+            "When edges set, sprinkle cheese on top.",
+            "Fold the omelette in half and serve immediately."
+        ],
+        "prep_time": "10 mins",
+        "difficulty": "Easy",
+        "calories": 350,
+        "image": "https://images.unsplash.com/photo-1510697277537-5471d0501cd2?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "milk": "water or cream",
+            "butter": "oil"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Tomato Salad",
+        "ingredients": [
+            "tomato",
+            "onion",
+            "olive oil",
+            "pepper",
+            "salt",
+            "basil"
+        ],
+        "steps": [
+            "Wash and slice tomatoes.",
+            "Finely slice the onion.",
+            "Arrange tomatoes and onions on a plate.",
+            "Drizzle generously with olive oil.",
+            "Season with salt, pepper, and fresh basil."
+        ],
+        "prep_time": "10 mins",
+        "difficulty": "Easy",
+        "calories": 180,
+        "image": "https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "olive oil": "vegetable oil",
+            "basil": "parsley or oregano"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Grilled Cheese Sandwich",
+        "ingredients": [
+            "bread",
+            "cheese",
+            "butter"
+        ],
+        "steps": [
+            "Butter one side of each bread slice.",
+            "Place cheese between the unbuttered sides.",
+            "Heat a pan over medium heat.",
+            "Grill sandwich until golden brown on one side.",
+            "Flip and grill the other side until cheese melts."
+        ],
+        "prep_time": "15 mins",
+        "difficulty": "Easy",
+        "calories": 400,
+        "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "butter": "mayonnaise"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Fruit Salad",
+        "ingredients": [
+            "apple",
+            "banana",
+            "orange",
+            "grape",
+            "strawberry",
+            "honey"
+        ],
+        "steps": [
+            "Wash all fruits thoroughly.",
+            "Peel and chop apples, bananas, and oranges.",
+            "Slice strawberries and halve grapes.",
+            "Combine all fruits in a large bowl.",
+            "Drizzle with honey and toss gently."
+        ],
+        "prep_time": "15 mins",
+        "difficulty": "Easy",
+        "calories": 220,
+        "image": "https://images.unsplash.com/photo-1565256504858-a5b65f7ce3b6?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "honey": "maple syrup or sugar"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Scrambled Eggs",
+        "ingredients": [
+            "eggs",
+            "milk",
+            "butter",
+            "salt",
+            "pepper",
+            "chives"
+        ],
+        "steps": [
+            "Whisk eggs with milk, salt, and pepper.",
+            "Melt butter in a pan over low-medium heat.",
+            "Pour in eggs and let them sit for a moment.",
+            "Gently push eggs across the pan with a spatula.",
+            "Cook until soft curds form. Garnish with chives."
+        ],
+        "prep_time": "10 mins",
+        "difficulty": "Easy",
+        "calories": 300,
+        "image": "https://images.unsplash.com/photo-1525351326368-efbb5cb6808d?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "milk": "cream",
+            "chives": "green onion"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Pancakes",
+        "ingredients": [
+            "eggs",
+            "milk",
+            "flour",
+            "butter",
+            "sugar",
+            "baking powder",
+            "syrup"
+        ],
+        "steps": [
+            "Mix flour, sugar, and baking powder in a bowl.",
+            "Whisk eggs and milk in a separate bowl.",
+            "Combine wet and dry ingredients. Do not overmix.",
+            "Pour batter onto a hot, buttered griddle.",
+            "Flip when bubbles appear on the surface.",
+            "Serve warm with syrup."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Medium",
+        "calories": 450,
+        "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "butter": "oil",
+            "syrup": "honey"
+        }
+    },
+    {
+        "id": 7,
+        "name": "French Toast",
+        "ingredients": [
+            "bread",
+            "eggs",
+            "milk",
+            "cinnamon",
+            "butter",
+            "vanilla"
+        ],
+        "steps": [
+            "Whisk eggs, milk, cinnamon, and vanilla.",
+            "Dip bread slices into the mixture, soaking both sides.",
+            "Melt butter in a skillet over medium heat.",
+            "Cook bread until golden brown on both sides.",
+            "Serve with syrup or powdered sugar."
+        ],
+        "prep_time": "15 mins",
+        "difficulty": "Easy",
+        "calories": 380,
+        "image": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "milk": "cream",
+            "butter": "oil"
+        }
+    },
+    {
+        "id": 8,
+        "name": "BLT Sandwich",
+        "ingredients": [
+            "bread",
+            "bacon",
+            "lettuce",
+            "tomato",
+            "mayonnaise"
+        ],
+        "steps": [
+            "Cook bacon until crispy. Drain on paper towels.",
+            "Toast the bread slices.",
+            "Spread mayonnaise on one side of each slice.",
+            "Layer lettuce, tomato, and bacon between the slices.",
+            "Cut in half and serve."
+        ],
+        "prep_time": "15 mins",
+        "difficulty": "Easy",
+        "calories": 500,
+        "image": "https://images.unsplash.com/photo-1553557202-e87f17b38dfd?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "mayonnaise": "mustard or avocado"
+        }
+    },
+    {
+        "id": 9,
+        "name": "Chicken Stir-Fry",
+        "ingredients": [
+            "chicken",
+            "broccoli",
+            "carrot",
+            "onion",
+            "soy sauce",
+            "garlic",
+            "rice",
+            "ginger"
+        ],
+        "steps": [
+            "Cut chicken into bite-sized pieces.",
+            "Chop broccoli, carrots, and onion.",
+            "Stir-fry chicken in a hot wok until cooked. Remove.",
+            "Stir-fry vegetables with garlic and ginger.",
+            "Return chicken to pan, add soy sauce, and toss.",
+            "Serve piping hot over steamed rice."
+        ],
+        "prep_time": "30 mins",
+        "difficulty": "Medium",
+        "calories": 550,
+        "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "soy sauce": "tamari",
+            "rice": "noodles"
+        }
+    },
+    {
+        "id": 10,
+        "name": "Spaghetti Carbonara",
+        "ingredients": [
+            "pasta",
+            "eggs",
+            "cheese",
+            "bacon",
+            "pepper",
+            "garlic"
+        ],
+        "steps": [
+            "Boil pasta in salted water until al dente.",
+            "Fry bacon/pancetta until crispy.",
+            "Whisk eggs and grated cheese in a bowl with pepper.",
+            "Drain pasta but keep some pasta water.",
+            "Toss hot pasta with bacon fat, then quickly mix in egg mixture (off heat).",
+            "Add pasta water to create a creamy sauce."
+        ],
+        "prep_time": "25 mins",
+        "difficulty": "Medium",
+        "calories": 600,
+        "image": "https://images.unsplash.com/photo-1612874742237-6526221588e3?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "bacon": "ham",
+            "cheese": "parmesan"
+        }
+    },
+    {
+        "id": 11,
+        "name": "Vegetable Soup",
+        "ingredients": [
+            "carrot",
+            "potato",
+            "onion",
+            "tomato",
+            "celery",
+            "broth",
+            "garlic"
+        ],
+        "steps": [
+            "Dice all vegetables into even chunks.",
+            "Sauté onion, garlic, and celery in a pot.",
+            "Add broth, potatoes, carrots, and tomatoes.",
+            "Bring to a boil, then simmer for 20 minutes.",
+            "Season with salt and herbs before serving."
+        ],
+        "prep_time": "40 mins",
+        "difficulty": "Easy",
+        "calories": 250,
+        "image": "https://images.unsplash.com/photo-1547592166-23acbe32870b?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "broth": "water with bouillon"
+        }
+    },
+    {
+        "id": 12,
+        "name": "Chicken Sandwich",
+        "ingredients": [
+            "bread",
+            "chicken",
+            "lettuce",
+            "tomato",
+            "mayonnaise",
+            "cheese",
+            "pickle"
+        ],
+        "steps": [
+            "Grill or pan-fry the chicken breast.",
+            "Toast the bun or bread.",
+            "Add cheese to chicken to melt.",
+            "Assemble with lettuce, tomato, pickles, and mayo.",
+            "Serve warm."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Easy",
+        "calories": 550,
+        "image": "https://images.unsplash.com/photo-1626082927389-d31c6d30a86c?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "chicken": "turkey",
+            "mayonnaise": "mustard"
+        }
+    },
+    {
+        "id": 13,
+        "name": "Cheeseburger",
+        "ingredients": [
+            "ground beef",
+            "bun",
+            "cheese",
+            "lettuce",
+            "tomato",
+            "onion",
+            "ketchup",
+            "mustard"
+        ],
+        "steps": [
+            "Form ground beef into patties. Season with salt.",
+            "Grill or fry patties on high heat.",
+            "Flip and place cheese slice on top to melt.",
+            "Toast bun halves.",
+            "Assemble burger with toppings and condiments."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Medium",
+        "calories": 700,
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "ground beef": "turkey or impossible burger"
+        }
+    },
+    {
+        "id": 14,
+        "name": "Caesar Salad",
+        "ingredients": [
+            "lettuce",
+            "croutons",
+            "parmesan cheese",
+            "chicken",
+            "caesar dressing",
+            "lemon"
+        ],
+        "steps": [
+            "Chop romaine lettuce and place in a large bowl.",
+            "Grill chicken and slice it.",
+            "Toss lettuce with caesar dressing and lemon juice.",
+            "Top with grilled chicken, croutons, and shavings of parmesan."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Medium",
+        "calories": 450,
+        "image": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "chicken": "shrimp"
+        }
+    },
+    {
+        "id": 15,
+        "name": "Green Smoothie",
+        "ingredients": [
+            "banana",
+            "spinach",
+            "milk",
+            "yogurt",
+            "honey",
+            "apple"
+        ],
+        "steps": [
+            "Peel banana and apple.",
+            "Place all ingredients in a blender.",
+            "Blend on high until completely smooth.",
+            "Pour into a tall glass and serve chilled."
+        ],
+        "prep_time": "5 mins",
+        "difficulty": "Easy",
+        "calories": 200,
+        "image": "https://images.unsplash.com/photo-1610970881699-44a5587cabec?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "milk": "almond milk",
+            "honey": "agave"
+        }
+    },
+    {
+        "id": 16,
+        "name": "Garlic Bread",
+        "ingredients": [
+            "bread",
+            "butter",
+            "garlic",
+            "parsley",
+            "cheese"
+        ],
+        "steps": [
+            "Preheat oven to 375°F (190°C).",
+            "Mix softened butter, minced garlic, and parsley.",
+            "Slice bread vertically but not all the way through.",
+            "Spread butter mixture in between slices.",
+            "Wrap in foil and bake for 15 mins. Unwrap for last 5 mins."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Easy",
+        "calories": 300,
+        "image": "https://images.unsplash.com/photo-1619531040576-f839d5ef9cd4?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "parsley": "oregano"
+        }
+    },
+    {
+        "id": 17,
+        "name": "Mashed Potatoes",
+        "ingredients": [
+            "potato",
+            "milk",
+            "butter",
+            "salt",
+            "pepper",
+            "garlic"
+        ],
+        "steps": [
+            "Peel and cube potatoes.",
+            "Boil in salted water until very tender.",
+            "Drain and return to pot.",
+            "Add butter, milk, salt, pepper, and minced garlic.",
+            "Mash until smooth and creamy."
+        ],
+        "prep_time": "30 mins",
+        "difficulty": "Easy",
+        "calories": 350,
+        "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "milk": "cream"
+        }
+    },
+    {
+        "id": 18,
+        "name": "Tuna Salad",
+        "ingredients": [
+            "canned tuna",
+            "mayonnaise",
+            "celery",
+            "onion",
+            "lemon",
+            "pickle"
+        ],
+        "steps": [
+            "Drain the liquid from the tuna can.",
+            "Finely chop celery, onion, and pickles.",
+            "In a bowl, mix tuna, veggies, mayonnaise, and lemon juice.",
+            "Season with salt and pepper.",
+            "Serve alone or in a sandwich."
+        ],
+        "prep_time": "10 mins",
+        "difficulty": "Easy",
+        "calories": 250,
+        "image": "https://plus.unsplash.com/premium_photo-1694699355278-838634e06229?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "mayonnaise": "greek yogurt"
+        }
+    },
+    {
+        "id": 19,
+        "name": "Greek Salad",
+        "ingredients": [
+            "cucumber",
+            "tomato",
+            "onion",
+            "feta cheese",
+            "olives",
+            "olive oil",
+            "oregano"
+        ],
+        "steps": [
+            "Chop cucumber, tomato, and onion into large chunks.",
+            "Mix in a bowl with olives.",
+            "Place a block of feta on top or crumble it.",
+            "Generously drizzle with olive oil and sprinkle oregano."
+        ],
+        "prep_time": "15 mins",
+        "difficulty": "Easy",
+        "calories": 280,
+        "image": "https://images.unsplash.com/photo-1623428187969-5da2dcea5ebf?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "onion": "red onion"
+        }
+    },
+    {
+        "id": 20,
+        "name": "Pasta with Tomato Sauce",
+        "ingredients": [
+            "pasta",
+            "tomato sauce",
+            "garlic",
+            "onion",
+            "basil",
+            "cheese",
+            "olive oil"
+        ],
+        "steps": [
+            "Cook pasta according to package instructions.",
+            "Sauté onion and garlic in olive oil.",
+            "Add tomato sauce and simmer for 10 minutes.",
+            "Stir in fresh basil.",
+            "Combine sauce with pasta and top with cheese."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Easy",
+        "calories": 400,
+        "image": "https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "tomato sauce": "crushed tomatoes"
+        }
+    },
+    {
+        "id": 21,
+        "name": "Roasted Vegetables",
+        "ingredients": [
+            "potato",
+            "carrot",
+            "broccoli",
+            "onion",
+            "olive oil",
+            "rosemary"
+        ],
+        "steps": [
+            "Preheat oven to 400°F (200°C).",
+            "Chop all vegetables into even pieces.",
+            "Toss on a baking sheet with olive oil and rosemary.",
+            "Roast for 30-40 minutes, tossing halfway.",
+            "Serve as a side dish."
+        ],
+        "prep_time": "45 mins",
+        "difficulty": "Easy",
+        "calories": 180,
+        "image": "https://images.unsplash.com/photo-1596450537482-62c5bda61555?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "rosemary": "thyme"
+        }
+    },
+    {
+        "id": 22,
+        "name": "Yogurt Parfait",
+        "ingredients": [
+            "yogurt",
+            "granola",
+            "berry",
+            "honey",
+            "mint"
+        ],
+        "steps": [
+            "Add a layer of yogurt to a glass.",
+            "Add a layer of granola.",
+            "Add a layer of fresh berries.",
+            "Repeat layers until glass is full.",
+            "Top with honey and mint."
+        ],
+        "prep_time": "5 mins",
+        "difficulty": "Easy",
+        "calories": 300,
+        "image": "https://images.unsplash.com/photo-1488477181946-6428a029177b?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "honey": "maple syrup"
+        }
+    },
+    {
+        "id": 23,
+        "name": "Egg Salad",
+        "ingredients": [
+            "eggs",
+            "mayonnaise",
+            "mustard",
+            "onion",
+            "celery",
+            "paprika"
+        ],
+        "steps": [
+            "Hard boil eggs for 10 minutes. Cool and peel.",
+            "Chop eggs into small pieces.",
+            "Mix with mayo, mustard, diced onion, and celery.",
+            "Season with salt, pepper, and paprika.",
+            "Serve on bread or lettuce leaves."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Easy",
+        "calories": 320,
+        "image": "https://images.unsplash.com/photo-1598514936302-602927233cbd?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "onion": "chives"
+        }
+    },
+    {
+        "id": 24,
+        "name": "Quesadilla",
+        "ingredients": [
+            "tortilla",
+            "cheese",
+            "chicken",
+            "pepper",
+            "onion",
+            "salsa"
+        ],
+        "steps": [
+            "Place tortilla in a pan.",
+            "Sprinkle cheese and fillings (chicken, peppers) on one half.",
+            "Fold the tortilla over the filling.",
+            "Cook until golden brown, then flip.",
+            "Slice into wedges and serve with salsa."
+        ],
+        "prep_time": "15 mins",
+        "difficulty": "Easy",
+        "calories": 500,
+        "image": "https://plus.unsplash.com/premium_photo-1664648184100-a1f435085445?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "chicken": "beef or beans"
+        }
+    },
+    {
+        "id": 25,
+        "name": "Fried Rice",
+        "ingredients": [
+            "rice",
+            "eggs",
+            "peas",
+            "carrot",
+            "onion",
+            "soy sauce",
+            "oil",
+            "garlic"
+        ],
+        "steps": [
+            "Use cold, day-old rice for best results.",
+            "Scramble eggs in a wok and remove.",
+            "Stir-fry chopped carrots, onions, and peas.",
+            "Add rice and stir-fry to break up clumps.",
+            "Add soy sauce and return eggs to the pan.",
+            "Toss everything together until hot."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Easy",
+        "calories": 450,
+        "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "peas": "corn"
+        }
+    },
+    {
+        "id": 26,
+        "name": "Beef Tacos",
+        "ingredients": [
+            "ground beef",
+            "tortilla",
+            "lettuce",
+            "cheese",
+            "salsa",
+            "onion",
+            "taco seasoning"
+        ],
+        "steps": [
+            "Brown ground beef in a skillet with chopped onions.",
+            "Stir in taco seasoning and a splash of water.",
+            "Simmer until sauce thickens.",
+            "Warm tortillas.",
+            "Assemble tacos with beef, cheese, lettuce, and salsa."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Easy",
+        "calories": 550,
+        "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "ground beef": "turkey or chicken",
+            "tortilla": "lettuce wrap"
+        }
+    },
+    {
+        "id": 27,
+        "name": "Caprese Salad",
+        "ingredients": [
+            "tomato",
+            "mozzarella cheese",
+            "basil",
+            "balsamic vinegar",
+            "olive oil"
+        ],
+        "steps": [
+            "Slice tomatoes and fresh mozzarella into rounds.",
+            "Arrange alternately on a platter.",
+            "Tuck fresh basil leaves between slices.",
+            "Drizzle with olive oil and balsamic vinegar.",
+            "Season with salt and pepper."
+        ],
+        "prep_time": "10 mins",
+        "difficulty": "Easy",
+        "calories": 250,
+        "image": "https://images.unsplash.com/photo-1529312266912-b33cf6227e2f?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "mozzarella cheese": "feta"
+        }
+    },
+    {
+        "id": 28,
+        "name": "Pesto Pasta",
+        "ingredients": [
+            "pasta",
+            "basil",
+            "parmesan cheese",
+            "olive oil",
+            "garlic",
+            "pine nuts"
+        ],
+        "steps": [
+            "Cook pasta until al dente. Reserve some water.",
+            "Blend basil, parmesan, garlic, pine nuts, and oil into pesto.",
+            "Toss hot pasta with pesto sauce.",
+            "Add pasta water if needed to loosen sauce.",
+            "Serve with extra cheese."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Easy",
+        "calories": 500,
+        "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "pine nuts": "walnuts or almonds"
+        }
+    },
+    {
+        "id": 29,
+        "name": "Guacamole",
+        "ingredients": [
+            "avocado",
+            "onion",
+            "tomato",
+            "lime",
+            "cilantro",
+            "salt"
+        ],
+        "steps": [
+            "Mash ripe avocados in a bowl.",
+            "Stir in diced onion, tomato, and cilantro.",
+            "Squeeze in fresh lime juice.",
+            "Season with salt to taste.",
+            "Serve with chips or veggies."
+        ],
+        "prep_time": "10 mins",
+        "difficulty": "Easy",
+        "calories": 150,
+        "image": "https://images.unsplash.com/photo-1604542031653-52e6bc83488f?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "lime": "lemon"
+        }
+    },
+    {
+        "id": 30,
+        "name": "Bruschetta",
+        "ingredients": [
+            "bread",
+            "tomato",
+            "garlic",
+            "basil",
+            "olive oil",
+            "balsamic vinegar"
+        ],
+        "steps": [
+            "Toast bread slices until crisp.",
+            "Rub garlic clove over hot bread.",
+            "Dice tomatoes and mix with basil, oil, and vinegar.",
+            "Spoon tomato mixture onto bread.",
+            "Serve immediately."
+        ],
+        "prep_time": "15 mins",
+        "difficulty": "Easy",
+        "calories": 180,
+        "image": "https://images.unsplash.com/photo-1572695157363-bc31c5d55132?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "basil": "parsley"
+        }
+    },
+    {
+        "id": 31,
+        "name": "Breakfast Burrito",
+        "ingredients": [
+            "tortilla",
+            "eggs",
+            "sausage",
+            "cheese",
+            "salsa",
+            "potato"
+        ],
+        "steps": [
+            "Cook sausage and diced potatoes in a skillet.",
+            "Scramble eggs in the same pan.",
+            "Warm tortilla.",
+            "Fill with egg mixture, cheese, and salsa.",
+            "Roll up and sear seam-side down."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Medium",
+        "calories": 600,
+        "image": "https://images.unsplash.com/photo-1566385443135-e51ee4b7264a?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "sausage": "bacon or beans"
+        }
+    },
+    {
+        "id": 32,
+        "name": "Vegetable Curry",
+        "ingredients": [
+            "potato",
+            "carrot",
+            "peas",
+            "coconut milk",
+            "curry powder",
+            "onion",
+            "garlic"
+        ],
+        "steps": [
+            "Sauté onion and garlic in a pot.",
+            "Add curry powder and toast briefly.",
+            "Add chopped potatoes, carrots, and coconut milk.",
+            "Simmer until vegetables are tender.",
+            "Stir in peas and serve over rice."
+        ],
+        "prep_time": "35 mins",
+        "difficulty": "Medium",
+        "calories": 400,
+        "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "coconut milk": "cream or milk"
+        }
+    },
+    {
+        "id": 33,
+        "name": "Oatmeal",
+        "ingredients": [
+            "oats",
+            "milk",
+            "honey",
+            "nut",
+            "fruit"
+        ],
+        "steps": [
+            "Combine oats and milk in a pot.",
+            "Simmer until thickened, stirring extensively.",
+            "Remove from heat.",
+            "Top with honey, nuts, and fresh fruit."
+        ],
+        "prep_time": "10 mins",
+        "difficulty": "Easy",
+        "calories": 300,
+        "image": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "milk": "water or almond milk"
+        }
+    },
+    {
+        "id": 34,
+        "name": "Frittata",
+        "ingredients": [
+            "eggs",
+            "potato",
+            "spinach",
+            "cheese",
+            "onion",
+            "milk"
+        ],
+        "steps": [
+            "Sauté potatoes and onions in an oven-safe skillet.",
+            "Add spinach and cook until wilted.",
+            "Whisk eggs, milk, and cheese. Pour over veggies.",
+            "Cook on stove until edges set.",
+            "Broil in oven until top is golden."
+        ],
+        "prep_time": "25 mins",
+        "difficulty": "Medium",
+        "calories": 350,
+        "image": "https://images.unsplash.com/photo-1619894991109-195971487532?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "spinach": "kale or broccoli"
+        }
+    },
+    {
+        "id": 35,
+        "name": "Chili",
+        "ingredients": [
+            "ground beef",
+            "beans",
+            "tomato sauce",
+            "onion",
+            "chili powder",
+            "cumin"
+        ],
+        "steps": [
+            "Brown beef and onions in a large pot.",
+            "Add beans, tomato sauce, and spices.",
+            "Simmer for at least 30 minutes.",
+            "Adjust seasoning and serve hot.",
+            "Top with cheese or sour cream if desired."
+        ],
+        "prep_time": "45 mins",
+        "difficulty": "Easy",
+        "calories": 500,
+        "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "beans": "lentils"
+        }
+    },
+    {
+        "id": 36,
+        "name": "Chocolate Mousse",
+        "ingredients": [
+            "chocolate",
+            "eggs",
+            "sugar",
+            "cream"
+        ],
+        "steps": [
+            "Melt chocolate and let cool slightly.",
+            "Separate eggs. Whisk yolks with sugar.",
+            "Fold yolks into chocolate.",
+            "Whip cream and fold in.",
+            "Whip egg whites and gently fold in.",
+            "Chill for 4 hours."
+        ],
+        "prep_time": "30 mins",
+        "difficulty": "Hard",
+        "calories": 400,
+        "image": "https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "sugar": "sweetener"
+        }
+    },
+    {
+        "id": 37,
+        "name": "Hummus",
+        "ingredients": [
+            "chickpeas",
+            "tahini",
+            "lemon",
+            "garlic",
+            "olive oil",
+            "cumin"
+        ],
+        "steps": [
+            "Drain and rinse canned chickpeas.",
+            "Combine all ingredients in a food processor.",
+            "Blend until smooth, adding water if needed.",
+            "Drizzle with oil and dust with paprika."
+        ],
+        "prep_time": "10 mins",
+        "difficulty": "Easy",
+        "calories": 200,
+        "image": "https://images.unsplash.com/photo-1577906096429-f73c2c312435?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "tahini": "sesame oil or peanut butter"
+        }
+    },
+    {
+        "id": 38,
+        "name": "Baked Potato",
+        "ingredients": [
+            "potato",
+            "butter",
+            "sour cream",
+            "cheese",
+            "chives",
+            "bacon"
+        ],
+        "steps": [
+            "Pierce potato and bake at 400°F (200°C) for 1 hour.",
+            "Slice open and fluff insides.",
+            "Top generously with butter, cheese, and bacon.",
+            "Add dollop of sour cream and chives."
+        ],
+        "prep_time": "60 mins",
+        "difficulty": "Easy",
+        "calories": 450,
+        "image": "https://images.unsplash.com/photo-1627993073740-9a48912e7534?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "sour cream": "yogurt"
+        }
+    },
+    {
+        "id": 39,
+        "name": "Nachos",
+        "ingredients": [
+            "chips",
+            "cheese",
+            "salsa",
+            "jalapeno",
+            "beans",
+            "sour cream"
+        ],
+        "steps": [
+            "Spread chips on a baking sheet.",
+            "Cover with beans and cheese.",
+            "Bake until cheese is bubbly.",
+            "Top with salsa, jalapenos, and sour cream.",
+            "Serve immediately."
+        ],
+        "prep_time": "15 mins",
+        "difficulty": "Easy",
+        "calories": 600,
+        "image": "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "chips": "fries"
+        }
+    },
+    {
+        "id": 40,
+        "name": "Risotto",
+        "ingredients": [
+            "rice",
+            "broth",
+            "parmesan cheese",
+            "butter",
+            "onion",
+            "white wine"
+        ],
+        "steps": [
+            "Sauté chopped onion in butter.",
+            "Add arborio rice and toast briefly.",
+            "Deglaze with wine.",
+            "Add warm broth one ladle at a time, stirring constantly.",
+            "When rice is creamy, stir in parmesan."
+        ],
+        "prep_time": "40 mins",
+        "difficulty": "Hard",
+        "calories": 450,
+        "image": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "white wine": "apple cider vinegar + water"
+        }
+    },
+    {
+        "id": 41,
+        "name": "Queso Dip",
+        "ingredients": [
+            "cheese",
+            "milk",
+            "jalapeno",
+            "tomato",
+            "cumin"
+        ],
+        "steps": [
+            "Dice jalapenos and tomatoes.",
+            "Melt cheese with milk in a saucepan over low heat.",
+            "Stir in veggies and cumin.",
+            "Cook until smooth and creamy.",
+            "Serve hot with chips."
+        ],
+        "prep_time": "15 mins",
+        "difficulty": "Easy",
+        "calories": 300,
+        "image": "https://images.unsplash.com/photo-1582295523730-80de02479e0a?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "milk": "cream"
+        }
+    },
+    {
+        "id": 42,
+        "name": "Banana Bread",
+        "ingredients": [
+            "banana",
+            "flour",
+            "sugar",
+            "butter",
+            "eggs",
+            "baking soda"
+        ],
+        "steps": [
+            "Mash ripe bananas.",
+            "Mix melted butter and sugar.",
+            "Add egg and mashed bananas.",
+            "Fold in flour and baking soda.",
+            "Bake at 350°F (175°C) for 60 mins."
+        ],
+        "prep_time": "70 mins",
+        "difficulty": "Medium",
+        "calories": 350,
+        "image": "https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "butter": "oil"
+        }
+    },
+    {
+        "id": 43,
+        "name": "Stuffed Peppers",
+        "ingredients": [
+            "pepper",
+            "ground beef",
+            "rice",
+            "tomato sauce",
+            "cheese"
+        ],
+        "steps": [
+            "Cut tops off peppers and remove seeds.",
+            "Mix raw beef, cooked rice, and sauce.",
+            "Stuff mixture into peppers.",
+            "Top with cheese.",
+            "Bake at 375°F (190°C) for 45 mins."
+        ],
+        "prep_time": "60 mins",
+        "difficulty": "Medium",
+        "calories": 400,
+        "image": "https://images.unsplash.com/photo-1598511757337-fe2cafc31ba0?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "ground beef": "turkey or lentils"
+        }
+    },
+    {
+        "id": 44,
+        "name": "Salsa",
+        "ingredients": [
+            "tomato",
+            "onion",
+            "jalapeno",
+            "cilantro",
+            "lime"
+        ],
+        "steps": [
+            "Roughly chop tomatoes, onions, and jalapenos.",
+            "Combine in a food processor.",
+            "Pulse until desired consistency.",
+            "Stir in chopped cilantro and lime juice.",
+            "Season with salt."
+        ],
+        "prep_time": "10 mins",
+        "difficulty": "Easy",
+        "calories": 50,
+        "image": "https://images.unsplash.com/photo-1593301077651-789a6919bc01?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "lime": "vinegar"
+        }
+    },
+    {
+        "id": 45,
+        "name": "Deviled Eggs",
+        "ingredients": [
+            "eggs",
+            "mayonnaise",
+            "mustard",
+            "paprika"
+        ],
+        "steps": [
+            "Hard boil eggs and peel.",
+            "Slice in half lengthwise.",
+            "Remove yolks and mash with mayo and mustard.",
+            "Pipe mixture back into whites.",
+            "Sprinkle with paprika."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Easy",
+        "calories": 150,
+        "image": "https://images.unsplash.com/photo-1595450849186-538fe6705d9e?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "mayonnaise": "yogurt"
+        }
+    },
+    {
+        "id": 46,
+        "name": "Pizza",
+        "ingredients": [
+            "bread",
+            "tomato sauce",
+            "cheese",
+            "pepperoni"
+        ],
+        "steps": [
+            "Use bread or tortilla as a base.",
+            "Spread tomato sauce.",
+            "Top with cheese and pepperoni.",
+            "Bake or broil until cheese melts and bubbles.",
+            "Slice and serve."
+        ],
+        "prep_time": "15 mins",
+        "difficulty": "Easy",
+        "calories": 400,
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "pepperoni": "vegetables"
+        }
+    },
+    {
+        "id": 47,
+        "name": "Coleslaw",
+        "ingredients": [
+            "cabbage",
+            "carrot",
+            "mayonnaise",
+            "vinegar",
+            "sugar"
+        ],
+        "steps": [
+            "Shred cabbage and carrots.",
+            "Whisk mayonnaise, vinegar, and sugar.",
+            "Toss vegetables with dressing.",
+            "Chill for at least 30 minutes before serving."
+        ],
+        "prep_time": "15 mins",
+        "difficulty": "Easy",
+        "calories": 200,
+        "image": "https://images.unsplash.com/photo-1529329618118-2432a2656334?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "sugar": "honey"
+        }
+    },
+    {
+        "id": 48,
+        "name": "Macaroni and Cheese",
+        "ingredients": [
+            "pasta",
+            "milk",
+            "cheese",
+            "butter",
+            "flour"
+        ],
+        "steps": [
+            "Boil pasta.",
+            "Make a roux with butter and flour.",
+            "Whisk in milk until thickened.",
+            "Stir in cheese until melted.",
+            "Combine with pasta."
+        ],
+        "prep_time": "25 mins",
+        "difficulty": "Medium",
+        "calories": 500,
+        "image": "https://images.unsplash.com/photo-1543339494-b4cd4f7ba686?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "milk": "cream"
+        }
+    },
+    {
+        "id": 49,
+        "name": "Chocolate Smoothie",
+        "ingredients": [
+            "banana",
+            "milk",
+            "cocoa powder",
+            "honey",
+            "peanut butter"
+        ],
+        "steps": [
+            "Peel banana.",
+            "Combine all ingredients in a blender.",
+            "Blend until smooth and creamy.",
+            "Add ice if desired."
+        ],
+        "prep_time": "5 mins",
+        "difficulty": "Easy",
+        "calories": 400,
+        "image": "https://images.unsplash.com/photo-1577805947697-89e18249d767?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "honey": "dates"
+        }
+    },
+    {
+        "id": 50,
+        "name": "Trail Mix",
+        "ingredients": [
+            "nut",
+            "chocolate chips",
+            "dried fruit",
+            "pretzel"
+        ],
+        "steps": [
+            "Combine all ingredients in a bowl.",
+            "Store in an airtight container.",
+            "Perfect energy snack on the go."
+        ],
+        "prep_time": "5 mins",
+        "difficulty": "Easy",
+        "calories": 300,
+        "image": "https://images.unsplash.com/photo-1599307767316-77e487107713?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "chocolate chips": "m&ms"
+        }
+    }
+]

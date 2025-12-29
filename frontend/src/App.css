@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+    --color-cafe-primary: #D4A373;
+    --color-cafe-accent: #F5C16C;
+    --color-cafe-bg: #FAEDCD;
+    --color-cafe-light: #FFF7E9;
+    --color-cafe-dark: #4E3620;
+    --color-cafe-muted: #7A5C4D;
+    --color-cafe-danger: #B3541E;
+
+    --font-sans: 'Quicksand', 'Outfit', sans-serif;
+
+    /* Custom Animations */
+    --animate-float: float 3s ease-in-out infinite;
+    --animate-wiggle: wiggle 1s ease-in-out infinite;
+
+    @keyframes float {
+
+        0%,
+        100% {
+            transform: translateY(0);
+        }
+
+        50% {
+            transform: translateY(-10px);
+        }
+    }
+
+    @keyframes wiggle {
+
+        0%,
+        100% {
+            transform: rotate(-3deg);
+        }
+
+        50% {
+            transform: rotate(3deg);
+        }
+    }
+}
+
+@layer base {
+    body {
+        @apply bg-cafe-bg text-cafe-dark antialiased;
+        /* Food pattern with soft beige overlay */
+        background-image: linear-gradient(rgba(250, 237, 205, 0.9), rgba(250, 237, 205, 0.9)), url('/background.png');
+        background-repeat: repeat;
+        background-size: 400px;
+        background-attachment: fixed;
+    }
+}
+
+@layer components {
+    .btn-primary {
+        @apply bg-cafe-primary text-white font-bold py-2 px-4 rounded-xl shadow-md hover:scale-105 transition-transform duration-200 active:scale-95;
+    }
+
+    .btn-secondary {
+        @apply bg-white text-cafe-dark border-2 border-cafe-bg font-bold py-2 px-4 rounded-xl shadow-sm hover:bg-cafe-light transition-colors duration-200;
+    }
+
+    .card {
+        @apply bg-white rounded-2xl shadow-lg border-2 border-cafe-bg p-6;
+    }
+
+    /* Animation Utilities */
+    .animate-float {
+        animation: float 3s ease-in-out infinite;
+    }
+
+    .animate-wiggle:hover {
+        animation: wiggle 0.5s ease-in-out infinite;
+    }
+}

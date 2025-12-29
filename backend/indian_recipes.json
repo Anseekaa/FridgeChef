@@ -1,0 +1,191 @@
+[
+    {
+        "name": "Butter Chicken",
+        "ingredients": [
+            "chicken_breast",
+            "butter",
+            "cream",
+            "tomato",
+            "garlic",
+            "ginger",
+            "garam_masala",
+            "yogurt"
+        ],
+        "instructions": "Marinate chicken in yogurt and spices. Cook in a creamy tomato sauce.",
+        "steps": [
+            "Marinate chicken with yogurt, garlic, ginger, and spices for 1 hour.",
+            "Sear chicken in a pan until cooked.",
+            "Simmer tomatoes, butter, and cream to make the sauce.",
+            "Add chicken to sauce and cook for 10 minutes.",
+            "Garnish with cilantro and serve with naan."
+        ],
+        "prep_time": "45 mins",
+        "difficulty": "Medium",
+        "calories": 600,
+        "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "cream": "coconut_milk",
+            "chicken_breast": "tofu"
+        }
+    },
+    {
+        "name": "Chana Masala",
+        "ingredients": [
+            "beans",
+            "onion",
+            "tomato",
+            "ginger",
+            "garlic",
+            "cilantro",
+            "lemon",
+            "chili"
+        ],
+        "instructions": "Spicy chickpea curry.",
+        "steps": [
+            "Sauté onions, ginger, and garlic until golden.",
+            "Add tomatoes and spices, cook until soft.",
+            "Add chickpeas (beans) and water, simmer for 20 mins.",
+            "Finish with lemon juice and fresh cilantro."
+        ],
+        "prep_time": "30 mins",
+        "difficulty": "Easy",
+        "calories": 350,
+        "image": "https://images.unsplash.com/photo-1585937421612-70a008356f36?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "beans": "lentils",
+            "tomato": "tomato_paste"
+        }
+    },
+    {
+        "name": "Palak Paneer",
+        "ingredients": [
+            "spinach",
+            "cheese",
+            "onion",
+            "garlic",
+            "ginger",
+            "cream",
+            "cumin"
+        ],
+        "instructions": "Cottage cheese cubes in spinach gravy.",
+        "steps": [
+            "Blanch spinach and blend into a paste.",
+            "Sauté cumin, onions, garlic, and ginger.",
+            "Add spinach puree and simmer.",
+            "Stir in cream and paneer (cheese) cubes.",
+            "Serve hot with rice or roti."
+        ],
+        "prep_time": "35 mins",
+        "difficulty": "Medium",
+        "calories": 400,
+        "image": "https://images.unsplash.com/photo-1606471191009-63994c53433b?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "cheese": "tofu",
+            "cream": "yogurt"
+        }
+    },
+    {
+        "name": "Aloo Gobi",
+        "ingredients": [
+            "potato",
+            "cauliflower",
+            "onion",
+            "tomato",
+            "turmeric",
+            "cumin",
+            "cilantro"
+        ],
+        "instructions": "Dry curry with potatoes and cauliflower.",
+        "steps": [
+            "Fry potatoes and cauliflower until golden.",
+            "Sauté onions and spices.",
+            "Add vegetables back to the pan and steam until tender.",
+            "Garnish with cilantro."
+        ],
+        "prep_time": "30 mins",
+        "difficulty": "Easy",
+        "calories": 250,
+        "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "potato": "sweet_potato"
+        }
+    },
+    {
+        "name": "Dal Tadka",
+        "ingredients": [
+            "lentils",
+            "onion",
+            "tomato",
+            "garlic",
+            "cumin",
+            "mustard",
+            "chili",
+            "turmeric"
+        ],
+        "instructions": "Yellow lentil soup with tempered spices.",
+        "steps": [
+            "Boil lentils with turmeric until soft.",
+            "In a small pan, heat ghee/oil and fry spices, garlic, and chilies (Tadka).",
+            "Pour the hot tadka over the cooked lentils.",
+            "Serve with steamed rice."
+        ],
+        "prep_time": "40 mins",
+        "difficulty": "Easy",
+        "calories": 300,
+        "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {}
+    },
+    {
+        "name": "Chicken Biryani",
+        "ingredients": [
+            "rice",
+            "chicken_breast",
+            "yogurt",
+            "onion",
+            "saffron",
+            "mint",
+            "spices"
+        ],
+        "instructions": "Layered aromatic rice and chicken.",
+        "steps": [
+            "Marinate chicken with yogurt and spices.",
+            "Par-boil basmati rice with whole spices.",
+            "Layer chicken and rice in a pot, adding saffron milk and mint.",
+            "Cover and cook on low heat (dum) for 20-30 mins."
+        ],
+        "prep_time": "60 mins",
+        "difficulty": "Hard",
+        "calories": 700,
+        "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "chicken_breast": "vegetables"
+        }
+    },
+    {
+        "name": "Masala Chai",
+        "ingredients": [
+            "milk",
+            "tea",
+            "sugar",
+            "ginger",
+            "cardamom",
+            "cinnamon",
+            "clove"
+        ],
+        "instructions": "Spiced Indian milk tea.",
+        "steps": [
+            "Boil water with crushed ginger and spices.",
+            "Add tea leaves and simmer.",
+            "Add milk and sugar, bring to a boil again.",
+            "Strain and serve hot."
+        ],
+        "prep_time": "10 mins",
+        "difficulty": "Easy",
+        "calories": 150,
+        "image": "https://images.unsplash.com/photo-1610836932470-36de5a6438dc?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "milk": "oat_milk",
+            "sugar": "honey"
+        }
+    }
+]

@@ -1,0 +1,157 @@
+[
+    {
+        "name": "Bread Pakoda",
+        "ingredients": [
+            "bread",
+            "potato",
+            "flour",
+            "chili",
+            "turmeric",
+            "cumin",
+            "oil"
+        ],
+        "instructions": "Deep-fried bread stuffed with spiced potatoes.",
+        "steps": [
+            "Boil and mash potatoes. Mix with spices and chili.",
+            "Make a batter with flour (besan), water, salt, and turmeric.",
+            "Sandwich the potato mixture between two slices of bread.",
+            "Cut into triangles, dip in batter, and deep fry until golden."
+        ],
+        "prep_time": "30 mins",
+        "difficulty": "Medium",
+        "calories": 400,
+        "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "flour": "chickpea_flour"
+        }
+    },
+    {
+        "name": "Samosa",
+        "ingredients": [
+            "flour",
+            "potato",
+            "pea",
+            "cumin",
+            "coriander",
+            "oil",
+            "chili"
+        ],
+        "instructions": "Crispy pastry filled with spiced potatoes and peas.",
+        "steps": [
+            "Knead a stiff dough with flour, oil, and water.",
+            "Sauté boiled potatoes and peas with spices.",
+            "Roll out dough, form cones, stuff with filling, and seal.",
+            "Deep fry on low heat until crispy and golden brown."
+        ],
+        "prep_time": "60 mins",
+        "difficulty": "Hard",
+        "calories": 300,
+        "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "pea": "corn"
+        }
+    },
+    {
+        "name": "Vada Pav",
+        "ingredients": [
+            "bread",
+            "potato",
+            "garlic",
+            "chili",
+            "mustard",
+            "flour",
+            "oil"
+        ],
+        "instructions": "The Indian Burger - potato fritter in a bun.",
+        "steps": [
+            "Mash boiled potatoes with spice paste (garlic, chili).",
+            "Form balls, dip in flour batter, and fry (Vada).",
+            "Slit the bread bun (Pav), spread chutneys if available.",
+            "Place hot Vada inside bread and serve."
+        ],
+        "prep_time": "40 mins",
+        "difficulty": "Medium",
+        "calories": 350,
+        "image": "https://images.unsplash.com/photo-1616035889721-f09c7a233959?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "flour": "chickpea_flour"
+        }
+    },
+    {
+        "name": "Aloo Tikki",
+        "ingredients": [
+            "potato",
+            "corn",
+            "bread",
+            "chili",
+            "cumin",
+            "coriander",
+            "oil"
+        ],
+        "instructions": "Crispy spiced potato patties.",
+        "steps": [
+            "Mash boiled potatoes with corn, spices, and breadcrumbs.",
+            "Shape into round patties (tikkis).",
+            "Shallow fry in oil until crispy and brown on both sides.",
+            "Serve with ketchup or chutney."
+        ],
+        "prep_time": "25 mins",
+        "difficulty": "Easy",
+        "calories": 200,
+        "image": "https://images.unsplash.com/photo-1594221708779-94832f4320d1?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "corn": "pea"
+        }
+    },
+    {
+        "name": "Onion Pakora",
+        "ingredients": [
+            "onion",
+            "flour",
+            "chili",
+            "cumin",
+            "oil",
+            "salt"
+        ],
+        "instructions": "Crispy onion fritters.",
+        "steps": [
+            "Slice onions thinly.",
+            "Mix with flour (besan), spices, and a splash of water to coat.",
+            "Drop clumps of the mixture into hot oil.",
+            "Fry until crisp and golden."
+        ],
+        "prep_time": "20 mins",
+        "difficulty": "Easy",
+        "calories": 250,
+        "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "flour": "chickpea_flour"
+        }
+    },
+    {
+        "name": "Pav Bhaji",
+        "ingredients": [
+            "bread",
+            "potato",
+            "tomato",
+            "onion",
+            "can",
+            "butter",
+            "cilantro"
+        ],
+        "instructions": "Spicy vegetable mash served with buttered bread.",
+        "steps": [
+            "Boil and mash potatoes and other veggies (peas, carrots).",
+            "Sauté onions and tomatoes with lots of butter and pav bhaji masala.",
+            "Mix in mashed veggies and cook until thick.",
+            "Serve hot with butter-toasted bread rolls."
+        ],
+        "prep_time": "45 mins",
+        "difficulty": "Medium",
+        "calories": 500,
+        "image": "https://images.unsplash.com/photo-1606491956689-2ea28c674675?auto=format&fit=crop&w=800&q=80",
+        "substitutes": {
+            "can": "pea"
+        }
+    }
+]
